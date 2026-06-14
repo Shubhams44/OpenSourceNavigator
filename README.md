@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
+![ML](https://img.shields.io/badge/ML-TF--IDF-orange)
+![Status](https://img.shields.io/badge/Status-Active-success)
+
 # 🚀 Open Source Navigator
 
 An AI-powered GitHub Project Recommender that suggests relevant open-source repositories based on user interests using Machine Learning (TF-IDF + Cosine Similarity).
