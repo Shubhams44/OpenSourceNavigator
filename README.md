@@ -62,11 +62,6 @@ streamlit run app.py
 
 ---
 
-## 📸 Screenshots
-
-(Add your screenshots here)
-
----
 
 ## 💡 Future Improvements
 
